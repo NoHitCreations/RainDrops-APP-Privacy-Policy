@@ -13,5 +13,5 @@ The app does not send any information to external servers.
 - No internet connection is required for the app to function
 
 ## Contact
-For inquiries about this app or this privacy policy, please visit the following page:  
-https://ci-en.net/creator/29456
+For inquiries about this app or this privacy policy, please visit the following Email:  
+pkypekaraoke1594@gmail.com
